@@ -213,3 +213,11 @@ could at worst mess with the bot/DB, never with your wallet.
 - Max 3 open invoices per user (anti-spam).
 - All admin actions are recorded in the `audit_log` table.
 - `.env` and `data/` are git-ignored and docker-ignored.
+
+---
+
+## 🤖 Continue with a new AI — Handoff (2026-11-08)
+- **What:** Paid Telegram-channel subscriptions via on-chain USDT (TRON/TON), watch-only.
+- **Built with:** Python 3.11 + aiogram v3 + SQLAlchemy async + APScheduler + httpx + Docker. Dockerized.
+- **Run:** copy `.env.example` → `.env` and fill it (see `Desktop/ALL-SECRETS.md` for which keys), then `docker compose up -d` (or `pip install -r requirements.txt && python main.py`).
+- **⚠️ Do NOT touch / never commit:** `.env` (BOT_TOKEN, API keys), `data/` (SQLite DB + media). No live secrets are committed — only `.env.example` templates ship.
