@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+title: "Telegram-Paid-Channel-Subscription-Bot-with-USDT-Auto-Payment"
+type: software
+authors:
+  - family-names: Zare
+    given-names: Nima
+    email: nima1991zare@gmail.com
+    website: "https://nimabuild.podu.dev/"
+repository-code: "https://github.com/nimabuild/Telegram-Paid-Channel-Subscription-Bot-with-USDT-Auto-Payment"
+url: "https://nimabuild.podu.dev/"
+abstract: "Telegram bot selling paid subscriptions to a private channel with fully automated on-chain USDT payment verification (TRON TRC-20 + TON) - watch-only, no private keys. Auto invite links, expiry auto-kick, renewal reminders, admin panel, EN/FA i18n. aiogram v3 + SQLAlchemy 2.0 + APScheduler + Docker. - by Nima Zare"
+keywords:
+  - Nima Zare
+  - Full-Stack Developer
+  - Telegram-Paid-Channel-Subscription-Bot-with-USDT-Auto-Payment
