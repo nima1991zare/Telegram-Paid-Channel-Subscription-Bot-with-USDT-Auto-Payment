@@ -213,3 +213,14 @@ could at worst mess with the bot/DB, never with your wallet.
 - Max 3 open invoices per user (anti-spam).
 - All admin actions are recorded in the `audit_log` table.
 - `.env` and `data/` are git-ignored and docker-ignored.
+
+---
+
+### Built by Nima Zare
+
+**Nima Zare** — Full-Stack Developer & Product Builder · Shiraz, Iran · remote worldwide
+
+- Portfolio: [nimabuild.podu.dev](https://nimabuild.podu.dev/)
+- GitHub: [@nimabuild](https://github.com/nimabuild)
+- LinkedIn: [nima-zare-dev](https://www.linkedin.com/in/nima-zare-dev/)
+- Email: nima1991zare@gmail.com
